@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background-color: #f8f8e8;
+}
+
+header{
+    width: 100%;
+}
+.navegacion {
+    width: 100%;
+    background: #f50464;
+    text-align: center;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    column-gap: 20px;
+    padding: 8px 16px;
+}
+.imagen-circulo {
+    width: 60px;    /* tamaño que quieras */
+    height: 60px;   /* mismo que width para que sea cuadrada */
+    border-radius: 50%;   /* esto la vuelve círculo */
+    object-fit: cover;     /* opcional: que la imagen cubra bien el área sin deformarse */
+}
+img {
+    justify-self: start;
+    width: 60px;
+    height: auto;
+    margin: 0;
+}
+h1 {
+    justify-self: center;
+    text-align: center;
+    margin: 0;
+}
+.menu {
+    justify-self: end;
+    list-style: none;
+    margin: 0;
+}
+.navegacion ul{
+    list-style: none;
+}
+.menu > li{
+    position: relative;
+    display: inline-block;
+}
+.menu > li > a{
+    display: block;
+    padding: 15px 20px;
+    color: #444444;
+    font-family: 'Open sans';
+    text-decoration: none;
+}
+.menu li a:hover{
+    color: #000000;
+    transition: all .3s;
+}
+.submenu{
+    position: absolute;
+    background: #ff4992;
+    width: 120%;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 1.5s;
+}
+.submenu li a{
+    display: block;
+    padding: 15px;
+    color: #000000;
+    font-family: 'Open sans';
+    text-decoration: none;
+}
+.menu li:hover .submenu{
+    visibility: visible;
+    opacity: 1;
+}
+.btone img{
+    width: 42px;
+    height: 42px;
+}
+.formulario{
+    justify-items: center;
+    text-align: center;
+}
+h2{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.formulario p{
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+iframe {
+    display: block;
+    margin: 40px auto;
+    border: none;
+    width: 90%;
+    max-width: 900px;
+    height: 500px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
